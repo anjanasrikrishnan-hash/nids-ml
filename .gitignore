@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.joblib
+models/*.joblib
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+# Keep the small sample data, but ignore full NSL-KDD downloads if large:
+# data/KDDTrain+.txt
+# data/KDDTest+.txt
